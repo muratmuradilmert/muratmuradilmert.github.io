@@ -6,18 +6,19 @@ permalink: /privacy.html
 
 # Block L – Privacy Policy
 
-*Last updated: November 18, 2026*
+*Last updated: December 11, 2026*
 
 This privacy policy explains how **Block L** ("the game"), developed by Murat Muradıl Mert ("we", "us"), handles
-information when you use it on Android devices.
+information when you use it on Android devices and on Apple devices (iPhone and iPad).
 
 ## Summary
 
 - The game does **not** require an account. We do **not** ask for your name, email or contacts, and we do **not**
   sell any information.
 - Your progress, scores and settings are stored on your device. If you use Google Play Games, your achievements,
-  best score and a backup of your progress are also saved to your Google Play Games account.
-- The game uses **Google Analytics for Firebase** to understand, without identifying you, how the game is played
+  best score and a backup of your progress are also saved to your Google Play Games account. On iPhone and iPad, if
+  you are signed in to Apple Game Center, your achievements and scores are sent to Game Center.
+- On Android, the game uses **Google Analytics for Firebase** to understand, without identifying you, how the game is played
   (for example, when a game or level ends) and to measure our ad campaigns.
 - The game shows ads through **Google AdMob**. The game does not sell anything: there are no in-app purchases.
   Google services may process some data as described below.
@@ -40,6 +41,9 @@ your choices and your region.
   personalized ads are shown. You can change your choice at any time from **Settings → Privacy options** in the game.
 - You can reset or delete your advertising ID, or opt out of ad personalization, in your Android device settings
   (**Settings → Google → Ads**).
+- On iPhone and iPad, the game asks for your permission through Apple's App Tracking Transparency prompt before the
+  device's advertising identifier (IDFA) is used. If you choose "Ask App Not to Track", ads are still shown but the
+  identifier is not used. You can change this at any time in **Settings → Privacy & Security → Tracking**.
 
 Learn more about how Google uses information from apps that use its services:
 https://policies.google.com/technologies/partner-sites
@@ -57,9 +61,17 @@ reinstalling. Your settings and an unfinished game stay on the device. You can d
 account settings (Play Games data). We do not receive your Google account details. Google's privacy policy applies:
 https://policies.google.com/privacy
 
+## Apple Game Center (iPhone and iPad)
+
+If you are signed in to Game Center on your iPhone or iPad, the game sends your unlocked achievements, your best
+Classic score and your Daily Puzzle scores to Game Center so they can be shown in achievement lists and leaderboards.
+Your Game Center nickname and avatar may be visible to other players on leaderboards, according to your Game Center
+settings. You can sign out of Game Center or change these settings in **Settings → Game Center**. We do not receive
+your Apple Account details. Apple's privacy policy applies: https://www.apple.com/legal/privacy/
+
 ## Analytics (Google Analytics for Firebase)
 
-The game uses Google Analytics for Firebase to collect usage information: for example that the game was opened, how
+On Android, the game uses Google Analytics for Firebase to collect usage information: for example that the game was opened, how
 long it was played, and when a game or level ends (mode, level, score and whether it was won). Firebase also collects
 device and app information such as device model, Android version, approximate location (country / city, derived from
 the IP address) and an app instance ID. We use this information only in aggregate, to improve the game and to measure
@@ -81,7 +93,10 @@ https://policies.google.com/privacy
 
 - **Internet / network state:** to load ads, to use Google Play Games (including the progress backup), to send
   analytics and to restore earlier purchases.
-- **Notifications:** optional reminders to play, which can be turned off in the game settings or in Android settings.
+- **Notifications:** optional reminders to play, which can be turned off in the game settings or in the device
+  settings (Android or iOS).
+- **Tracking (iPhone and iPad):** asked through Apple's App Tracking Transparency prompt, only for advertising (see
+  above).
 - **Vibration:** optional haptic feedback, which can be turned off in the game settings.
 
 ## Children
@@ -103,18 +118,19 @@ If you have any questions about this privacy policy, contact us at: **muratmurad
 
 # Block L – Gizlilik Politikası
 
-*Son güncelleme: 18 Kasım 2026*
+*Son güncelleme: 11 Aralık 2026*
 
 Bu gizlilik politikası, Murat Muradıl Mert ("biz") tarafından geliştirilen **Block L** ("oyun") adlı oyunu Android
-cihazlarda kullandığınızda bilgilerin nasıl işlendiğini açıklar.
+cihazlarda ve Apple cihazlarda (iPhone ve iPad) kullandığınızda bilgilerin nasıl işlendiğini açıklar.
 
 ## Özet
 
 - Oyun bir hesap **gerektirmez**. Adınızı, e-postanızı veya kişilerinizi **istemeyiz** ve hiçbir bilgiyi
   **satmayız**.
 - İlerlemeniz, puanlarınız ve ayarlarınız cihazınızda saklanır. Google Play Games kullanıyorsanız başarımlarınız,
-  en iyi puanınız ve ilerlemenizin bir yedeği Google Play Games hesabınıza da kaydedilir.
-- Oyun, sizi tanımlamadan oyunun nasıl oynandığını anlamak (örneğin bir oyunun ya da bölümün ne zaman bittiği) ve
+  en iyi puanınız ve ilerlemenizin bir yedeği Google Play Games hesabınıza da kaydedilir. iPhone ve iPad'de Apple
+  Game Center'da oturumunuz açıksa başarımlarınız ve puanlarınız Game Center'a gönderilir.
+- Android'de oyun, sizi tanımlamadan oyunun nasıl oynandığını anlamak (örneğin bir oyunun ya da bölümün ne zaman bittiği) ve
   reklam kampanyalarımızı ölçmek için **Google Analytics for Firebase** kullanır.
 - Oyun **Google AdMob** aracılığıyla reklam gösterir. Oyunda hiçbir şey satılmaz: uygulama içi satın alma yoktur.
   Google hizmetleri bazı verileri aşağıda açıklandığı şekilde işleyebilir.
@@ -137,6 +153,10 @@ kişiselleştirilmemiş reklamlar göstermek için kullanabilir.
   değiştirebilirsiniz.
 - Reklam kimliğinizi Android ayarlarından (**Ayarlar → Google → Reklamlar**) sıfırlayabilir, silebilir veya reklam
   kişiselleştirmesini kapatabilirsiniz.
+- iPhone ve iPad'de oyun, cihazın reklam kimliği (IDFA) kullanılmadan önce Apple'ın Uygulama İzleme Şeffaflığı
+  penceresiyle izninizi ister. "Uygulamadan İzlememesini İste"yi seçerseniz reklamlar yine gösterilir ama bu kimlik
+  kullanılmaz. Tercihinizi istediğiniz zaman **Ayarlar → Gizlilik ve Güvenlik → İzleme** bölümünden
+  değiştirebilirsiniz.
 
 Google'ın, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı hakkında:
 https://policies.google.com/technologies/partner-sites
@@ -154,9 +174,18 @@ Oyunlar** özelliğiyle Play Games hesabınızda tutar. Ayarlarınız ve yarım 
 hesap ayarlarınızdan (Play Games verileri) silebilirsiniz. Google hesap bilgilerinizi almayız. Google'ın gizlilik
 politikası geçerlidir: https://policies.google.com/privacy
 
+## Apple Game Center (iPhone ve iPad)
+
+iPhone veya iPad'inizde Game Center'da oturumunuz açıksa oyun, kazandığınız başarımları, Klasik moddaki en iyi
+puanınızı ve Günlük Bulmaca puanlarınızı başarım listelerinde ve skor tablolarında gösterilmek üzere Game Center'a
+gönderir. Game Center takma adınız ve avatarınız, Game Center ayarlarınıza bağlı olarak skor tablolarında diğer
+oyunculara görünebilir. Game Center'dan **Ayarlar → Game Center** bölümünden çıkış yapabilir veya bu ayarları
+değiştirebilirsiniz. Apple hesap bilgilerinizi almayız. Apple'ın gizlilik politikası geçerlidir:
+https://www.apple.com/tr/legal/privacy/
+
 ## Analiz (Google Analytics for Firebase)
 
-Oyun, kullanım bilgilerini toplamak için Google Analytics for Firebase kullanır: örneğin oyunun açıldığı, ne kadar
+Android'de oyun, kullanım bilgilerini toplamak için Google Analytics for Firebase kullanır: örneğin oyunun açıldığı, ne kadar
 oynandığı ve bir oyunun ya da bölümün ne zaman bittiği (mod, bölüm, puan ve kazanılıp kazanılmadığı). Firebase ayrıca
 cihaz modeli, Android sürümü, yaklaşık konum (IP adresinden çıkarılan ülke / şehir) ve uygulama örneği kimliği gibi
 cihaz ve uygulama bilgilerini toplar. Bu bilgileri yalnızca toplu olarak, oyunu geliştirmek ve Google Ads
@@ -178,7 +207,10 @@ Google'ın gizlilik politikası geçerlidir: https://policies.google.com/privacy
 
 - **İnternet / ağ durumu:** reklamları yüklemek, Google Play Games'i (ilerleme yedeği dahil) kullanmak, analiz
   verilerini göndermek ve önceki satın almaları geri yüklemek için.
-- **Bildirimler:** isteğe bağlı oynama hatırlatmaları; oyun ayarlarından veya Android ayarlarından kapatılabilir.
+- **Bildirimler:** isteğe bağlı oynama hatırlatmaları; oyun ayarlarından veya cihaz ayarlarından (Android ya da
+  iOS) kapatılabilir.
+- **İzleme (iPhone ve iPad):** yalnız reklam için, Apple'ın Uygulama İzleme Şeffaflığı penceresiyle sorulur (yukarıya
+  bakın).
 - **Titreşim:** isteğe bağlı dokunsal geri bildirim; oyun ayarlarından kapatılabilir.
 
 ## Çocuklar
